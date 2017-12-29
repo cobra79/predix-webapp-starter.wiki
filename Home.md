@@ -5,4 +5,4 @@ Asset information will be displayed directly (not using predix-ui components).
 
 The page has two sections to perform get and post requests.
 
-![](/img/get_engine.png)
+![](./img/get_engine.png)
